@@ -1,1 +1,3 @@
-Test
+Note: Neo's Bot List is in BETA, meaning that it might not work properly.
+
+If you find a bug in NBL itself join the official Discord server at https://discord.gg/vgSZxeq. If it has to do with a certain bot, join said bot's support server. If the bot doesn't have a support server, figure it out I guess...
